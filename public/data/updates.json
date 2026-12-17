@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:50:09.346Z",
+  "generatedAt": "2026-12-17T14:06:32.018Z",
   "count": 150,
   "sources": [
     {
@@ -26,17 +26,27 @@
   "items": [
     {
       "id": 1,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "category": "news",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": []
+    },
+    {
+      "id": 2,
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T20:07:25.000Z",
-      "summary": "215 points, 88 comments",
+      "summary": "336 points, 128 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50925298",
       "tags": []
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
@@ -46,29 +56,29 @@
       "tags": []
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T16:22:03.000Z",
-      "summary": "413 points, 314 comments",
+      "summary": "526 points, 387 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50921788",
       "tags": []
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T16:03:28.000Z",
-      "summary": "629 points, 300 comments",
+      "summary": "725 points, 330 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50921547",
       "tags": []
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "source": "Google DeepMind",
@@ -78,79 +88,92 @@
       "tags": []
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T15:54:59.000Z",
-      "summary": "553 points, 222 comments",
+      "summary": "605 points, 239 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50921426",
       "tags": []
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T15:19:06.000Z",
-      "summary": "424 points, 109 comments",
+      "summary": "560 points, 148 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50920909",
       "tags": [
         "open-weights"
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-16T02:51:33.000Z",
-      "summary": "New model on Hugging Face · text-generation. 1856 downloads, 270 likes.",
+      "summary": "New model on Hugging Face · text-generation. 90204 downloads, 341 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T01:42:12.000Z",
-      "summary": "191 points, 101 comments",
+      "summary": "196 points, 102 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50913660",
       "tags": []
     },
     {
-      "id": 10,
+      "id": 11,
+      "title": "naklecha/caramel-2",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "source": "Hugging Face Models",
+      "category": "model",
+      "date": "2026-12-16T01:37:18.000Z",
+      "summary": "New model on Hugging Face · text-to-speech. 2407 downloads, 158 likes.",
+      "tags": [
+        "text to speech",
+        "new-model"
+      ]
+    },
+    {
+      "id": 12,
       "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
       "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T01:02:34.000Z",
-      "summary": "96 points, 134 comments",
+      "summary": "97 points, 141 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50913292",
       "tags": []
     },
     {
-      "id": 11,
+      "id": 13,
       "title": "We call upon Congress to protect open source and open-weight A.I.",
       "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-16T00:36:57.000Z",
-      "summary": "1166 points, 393 comments",
+      "summary": "1197 points, 400 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50913048",
       "tags": [
         "open-weights"
       ]
     },
     {
-      "id": 12,
+      "id": 14,
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI",
@@ -160,7 +183,7 @@
       "tags": []
     },
     {
-      "id": 13,
+      "id": 15,
       "title": "How Brex is testing Daybreak to speed up security reviews",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI",
@@ -170,18 +193,18 @@
       "tags": []
     },
     {
-      "id": 14,
+      "id": 16,
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-15T22:07:20.000Z",
-      "summary": "607 points, 179 comments",
+      "summary": "610 points, 184 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50911482",
       "tags": []
     },
     {
-      "id": 15,
+      "id": 17,
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "source": "Google DeepMind",
@@ -191,17 +214,7 @@
       "tags": []
     },
     {
-      "id": 16,
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "news",
-      "date": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "tags": []
-    },
-    {
-      "id": 17,
+      "id": 18,
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
@@ -211,7 +224,17 @@
       "tags": []
     },
     {
-      "id": 18,
+      "id": 19,
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "news",
+      "date": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": []
+    },
+    {
+      "id": 20,
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "source": "Google DeepMind",
@@ -221,18 +244,18 @@
       "tags": []
     },
     {
-      "id": 19,
+      "id": 21,
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-15T16:19:24.000Z",
-      "summary": "245 points, 127 comments",
+      "summary": "247 points, 128 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50906767",
       "tags": []
     },
     {
-      "id": 20,
+      "id": 22,
       "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
       "url": "https://arxiv.org/abs/2612.19018",
       "source": "Hacker News",
@@ -243,7 +266,7 @@
       "tags": []
     },
     {
-      "id": 21,
+      "id": 23,
       "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
       "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
       "source": "Hacker News",
@@ -254,18 +277,18 @@
       "tags": []
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-15T14:53:47.000Z",
-      "summary": "515 points, 198 comments",
+      "summary": "523 points, 199 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50905666",
       "tags": []
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "source": "Google DeepMind",
@@ -275,7 +298,7 @@
       "tags": []
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "How Meesho lets AI clear low-risk pull requests",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "source": "OpenAI",
@@ -285,7 +308,7 @@
       "tags": []
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "OpenAI",
@@ -297,7 +320,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 28,
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI",
@@ -307,7 +330,7 @@
       "tags": []
     },
     {
-      "id": 27,
+      "id": 29,
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "source": "OpenAI",
@@ -317,7 +340,7 @@
       "tags": []
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "Is insurance the answer?",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "source": "OpenAI",
@@ -327,7 +350,7 @@
       "tags": []
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "3M open-weight models, and what's inside one",
       "url": "https://ngrok.com/blog/open-weight-models",
       "source": "Hacker News",
@@ -340,70 +363,70 @@
       ]
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-14T17:12:31.000Z",
-      "summary": "633 points, 324 comments",
+      "summary": "634 points, 324 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50893169",
       "tags": [
         "agents"
       ]
     },
     {
-      "id": 31,
+      "id": 33,
       "title": "LLM Memory Calculator",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-14T16:01:18.000Z",
-      "summary": "160 points, 30 comments",
+      "summary": "161 points, 30 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50891904",
       "tags": []
     },
     {
-      "id": 32,
+      "id": 34,
       "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-14T13:04:55.000Z",
-      "summary": "New model on Hugging Face · text-generation. 160942 downloads, 427 likes.",
+      "summary": "New model on Hugging Face · text-generation. 269389 downloads, 452 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 33,
+      "id": 35,
       "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-14T13:00:05.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 550650 downloads, 333 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 1021422 downloads, 352 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 34,
+      "id": 36,
       "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-14T12:56:12.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 4032 downloads, 489 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 5347 downloads, 520 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 35,
+      "id": 37,
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
       "source": "OpenAI",
@@ -413,26 +436,6 @@
       "tags": [
         "inference"
       ]
-    },
-    {
-      "id": 36,
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "category": "news",
-      "date": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "tags": []
-    },
-    {
-      "id": 37,
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "category": "news",
-      "date": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "tags": []
     },
     {
       "id": 38,
@@ -446,19 +449,39 @@
     },
     {
       "id": 39,
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "news",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "tags": []
+    },
+    {
+      "id": 40,
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "news",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "tags": []
+    },
+    {
+      "id": 41,
       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
       "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-13T14:26:20.000Z",
-      "summary": "324 points, 46 comments",
+      "summary": "325 points, 46 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50876782",
       "tags": [
         "open-weights"
       ]
     },
     {
-      "id": 40,
+      "id": 42,
       "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
@@ -469,7 +492,7 @@
       "tags": []
     },
     {
-      "id": 41,
+      "id": 43,
       "title": "OpenAI reportedly sees major revenue slowdown",
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "Hacker News",
@@ -480,20 +503,20 @@
       "tags": []
     },
     {
-      "id": 42,
+      "id": 44,
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-12T15:40:56.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 44508 downloads, 3267 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 66827 downloads, 3454 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 43,
+      "id": 45,
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "OpenAI",
@@ -503,13 +526,13 @@
       "tags": []
     },
     {
-      "id": 44,
+      "id": 46,
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-11T17:12:56.000Z",
-      "summary": "231 points, 43 comments",
+      "summary": "232 points, 43 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50855968",
       "tags": [
         "fine-tuning",
@@ -517,20 +540,20 @@
       ]
     },
     {
-      "id": 45,
+      "id": 47,
       "title": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-11T17:00:39.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 314257 downloads, 302 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 365086 downloads, 317 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 46,
+      "id": 48,
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "source": "Google DeepMind",
@@ -540,7 +563,7 @@
       "tags": []
     },
     {
-      "id": 47,
+      "id": 49,
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "Hacker News",
@@ -551,7 +574,7 @@
       "tags": []
     },
     {
-      "id": 48,
+      "id": 50,
       "title": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "source": "Hacker News",
@@ -564,33 +587,33 @@
       ]
     },
     {
-      "id": 49,
+      "id": 51,
       "title": "fishaudio/realtime1-mini-thinker",
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-11T07:23:18.000Z",
-      "summary": "New model on Hugging Face · audio-text-to-text. 1128 downloads, 279 likes.",
+      "summary": "New model on Hugging Face · audio-text-to-text. 1418 downloads, 300 likes.",
       "tags": [
         "audio text to text",
         "new-model"
       ]
     },
     {
-      "id": 50,
+      "id": 52,
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-11T04:24:00.000Z",
-      "summary": "New model on Hugging Face · text-to-audio. 7849 downloads, 984 likes.",
+      "summary": "New model on Hugging Face · text-to-audio. 9008 downloads, 1037 likes.",
       "tags": [
         "text to audio",
         "new-model"
       ]
     },
     {
-      "id": 51,
+      "id": 53,
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
@@ -603,7 +626,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 54,
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "OpenAI",
@@ -613,7 +636,7 @@
       "tags": []
     },
     {
-      "id": 53,
+      "id": 55,
       "title": "Grafana introduces open-weight models for Observability",
       "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "Hacker News",
@@ -626,7 +649,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 56,
       "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
       "source": "Hacker News",
@@ -639,7 +662,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 57,
       "title": "Gemini Transcribe 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "Hacker News",
@@ -650,20 +673,20 @@
       "tags": []
     },
     {
-      "id": 56,
+      "id": 58,
       "title": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-10T17:16:23.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 716104 downloads, 264 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 865811 downloads, 277 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 57,
+      "id": 59,
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "Google DeepMind",
@@ -673,7 +696,7 @@
       "tags": []
     },
     {
-      "id": 58,
+      "id": 60,
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI",
@@ -683,7 +706,7 @@
       "tags": []
     },
     {
-      "id": 59,
+      "id": 61,
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI",
@@ -693,7 +716,7 @@
       "tags": []
     },
     {
-      "id": 60,
+      "id": 62,
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "source": "Google DeepMind",
@@ -703,20 +726,20 @@
       "tags": []
     },
     {
-      "id": 61,
+      "id": 63,
       "title": "SteelmanLabs/Dexter-1-0.8B",
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-10T13:37:26.000Z",
-      "summary": "New model on Hugging Face · robotics. 2962 downloads, 567 likes.",
+      "summary": "New model on Hugging Face · robotics. 3645 downloads, 589 likes.",
       "tags": [
         "robotics",
         "new-model"
       ]
     },
     {
-      "id": 62,
+      "id": 64,
       "title": "Additional privacy information for Australian users",
       "url": "https://openai.com/policies/au-privacy-information",
       "source": "OpenAI",
@@ -726,20 +749,20 @@
       "tags": []
     },
     {
-      "id": 63,
+      "id": 65,
       "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-10T10:40:20.000Z",
-      "summary": "New model on Hugging Face · text-generation. 145076 downloads, 308 likes.",
+      "summary": "New model on Hugging Face · text-generation. 185718 downloads, 313 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 64,
+      "id": 66,
       "title": "Reconstructing molecular structures with AI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "source": "OpenAI",
@@ -749,20 +772,20 @@
       "tags": []
     },
     {
-      "id": 65,
+      "id": 67,
       "title": "thinkingmachines/Inkling-2-Mini-Base",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-09T21:59:57.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 7124 downloads, 503 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 8236 downloads, 510 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 66,
+      "id": 68,
       "title": "Anthropic announces Explore, a Claude artifacts app store",
       "url": "https://claude.com/resources/articles/explore-artifacts",
       "source": "Hacker News",
@@ -773,7 +796,7 @@
       "tags": []
     },
     {
-      "id": 67,
+      "id": 69,
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI",
@@ -783,7 +806,7 @@
       "tags": []
     },
     {
-      "id": 68,
+      "id": 70,
       "title": "Anthropic tries to block Claude from being used to crack security systems",
       "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
       "source": "Hacker News",
@@ -794,7 +817,7 @@
       "tags": []
     },
     {
-      "id": 69,
+      "id": 71,
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "source": "OpenAI",
@@ -804,13 +827,13 @@
       "tags": []
     },
     {
-      "id": 70,
+      "id": 72,
       "title": "Zyphra/ZAYA1.5-8B-Diffusion",
       "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-09T13:01:37.000Z",
-      "summary": "New model on Hugging Face · text-generation. 3127 downloads, 279 likes.",
+      "summary": "New model on Hugging Face · text-generation. 3673 downloads, 284 likes.",
       "tags": [
         "generative media",
         "text generation",
@@ -818,7 +841,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 73,
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "OpenAI",
@@ -828,44 +851,44 @@
       "tags": []
     },
     {
-      "id": 72,
+      "id": 74,
       "title": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-09T08:05:01.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 1960920 downloads, 535 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 2310074 downloads, 558 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 73,
+      "id": 75,
       "title": "Cloudflare/clef-2",
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-08T22:06:42.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 2855 downloads, 469 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 3436 downloads, 487 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 74,
+      "id": 76,
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-08T19:57:30.000Z",
-      "summary": "507 points, 212 comments",
+      "summary": "507 points, 211 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50813672",
       "tags": []
     },
     {
-      "id": 75,
+      "id": 77,
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "source": "OpenAI",
@@ -875,7 +898,7 @@
       "tags": []
     },
     {
-      "id": 76,
+      "id": 78,
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "source": "Google DeepMind",
@@ -885,31 +908,31 @@
       "tags": []
     },
     {
-      "id": 77,
+      "id": 79,
       "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-08T11:43:29.000Z",
-      "summary": "514 points, 431 comments",
+      "summary": "515 points, 431 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50806994",
       "tags": []
     },
     {
-      "id": 78,
+      "id": 80,
       "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-08T09:53:44.000Z",
-      "summary": "New model on Hugging Face · text-generation. 211777 downloads, 340 likes.",
+      "summary": "New model on Hugging Face · text-generation. 285698 downloads, 395 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 79,
+      "id": 81,
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "source": "OpenAI",
@@ -919,7 +942,7 @@
       "tags": []
     },
     {
-      "id": 80,
+      "id": 82,
       "title": "Millennium expands access to OpenAI models and expertise",
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "source": "OpenAI",
@@ -929,46 +952,33 @@
       "tags": []
     },
     {
-      "id": 81,
+      "id": 83,
       "title": "Nanbeige/Nanbeige4.3-3B",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-08T01:40:01.000Z",
-      "summary": "New model on Hugging Face · text-generation. 16770 downloads, 1655 likes.",
+      "summary": "New model on Hugging Face · text-generation. 18506 downloads, 1668 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 82,
-      "title": "Nanbeige/Nanbeige4.3-3B-GGUF",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
-      "source": "Hugging Face Models",
-      "category": "model",
-      "date": "2026-12-08T01:37:23.000Z",
-      "summary": "New model on Hugging Face · text-generation. 172768 downloads, 417 likes.",
-      "tags": [
-        "text generation",
-        "new-model"
-      ]
-    },
-    {
-      "id": 83,
+      "id": 84,
       "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-07T23:56:07.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 1443710 downloads, 631 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 1635309 downloads, 639 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 84,
+      "id": 85,
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "url": "https://cohere.com/blog/transcribe-2",
       "source": "Hacker News",
@@ -981,46 +991,46 @@
       ]
     },
     {
-      "id": 85,
+      "id": 86,
       "title": "ukisai/Swift-Qwen4-35B-A3B",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-07T18:55:29.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 4901 downloads, 629 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 5602 downloads, 643 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 86,
+      "id": 87,
       "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-07T17:02:52.000Z",
-      "summary": "New model on Hugging Face · image-to-image. 409761 downloads, 1142 likes.",
+      "summary": "New model on Hugging Face · image-to-image. 431816 downloads, 1177 likes.",
       "tags": [
         "image to image",
         "new-model"
       ]
     },
     {
-      "id": 87,
+      "id": 88,
       "title": "google/magenta-realtime-3",
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-07T16:20:48.000Z",
-      "summary": "New model on Hugging Face · audio-to-audio. 21217 downloads, 626 likes.",
+      "summary": "New model on Hugging Face · audio-to-audio. 22656 downloads, 635 likes.",
       "tags": [
         "audio to audio",
         "new-model"
       ]
     },
     {
-      "id": 88,
+      "id": 89,
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "source": "Hacker News",
@@ -1031,7 +1041,7 @@
       "tags": []
     },
     {
-      "id": 89,
+      "id": 90,
       "title": "Learnings from running an LLM honeypot network",
       "url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "Hacker News",
@@ -1042,7 +1052,7 @@
       "tags": []
     },
     {
-      "id": 90,
+      "id": 91,
       "title": "Mid-conversation system instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Hacker News",
@@ -1053,7 +1063,7 @@
       "tags": []
     },
     {
-      "id": 91,
+      "id": 92,
       "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
       "source": "Hacker News",
@@ -1064,18 +1074,18 @@
       "tags": []
     },
     {
-      "id": 92,
+      "id": 93,
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-06T13:36:11.000Z",
-      "summary": "1164 points, 369 comments",
+      "summary": "1165 points, 369 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50783703",
       "tags": []
     },
     {
-      "id": 93,
+      "id": 94,
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
@@ -1086,31 +1096,31 @@
       "tags": []
     },
     {
-      "id": 94,
+      "id": 95,
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-05T18:27:15.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 5044120 downloads, 2363 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 5480647 downloads, 2406 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 95,
+      "id": 96,
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "category": "news",
       "date": "2026-12-05T17:22:31.000Z",
-      "summary": "1262 points, 839 comments",
+      "summary": "1262 points, 840 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50775641",
       "tags": []
     },
     {
-      "id": 96,
+      "id": 97,
       "title": "OpenAI mcpfs: MCP Filesystem Tools",
       "url": "https://github.com/openai/mcpfs",
       "source": "Hacker News",
@@ -1121,20 +1131,20 @@
       "tags": []
     },
     {
-      "id": 97,
+      "id": 98,
       "title": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-05T09:25:30.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 1862099 downloads, 669 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 2067062 downloads, 681 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 98,
+      "id": 99,
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI",
@@ -1144,20 +1154,20 @@
       "tags": []
     },
     {
-      "id": 99,
+      "id": 100,
       "title": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
       "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-05T06:58:02.000Z",
-      "summary": "New model on Hugging Face · text-generation. 114200 downloads, 460 likes.",
+      "summary": "New model on Hugging Face · text-generation. 119805 downloads, 467 likes.",
       "tags": [
         "text generation",
         "new-model"
       ]
     },
     {
-      "id": 100,
+      "id": 101,
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "Hacker News",
@@ -1168,7 +1178,7 @@
       "tags": []
     },
     {
-      "id": 101,
+      "id": 102,
       "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
       "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
       "source": "Hacker News",
@@ -1179,7 +1189,7 @@
       "tags": []
     },
     {
-      "id": 102,
+      "id": 103,
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
@@ -1190,7 +1200,7 @@
       "tags": []
     },
     {
-      "id": 103,
+      "id": 104,
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
@@ -1201,7 +1211,7 @@
       "tags": []
     },
     {
-      "id": 104,
+      "id": 105,
       "title": "C64 3D first person game written in assembly by an LLM",
       "url": "https://github.com/needlestack/lest-c64",
       "source": "Hacker News",
@@ -1212,20 +1222,20 @@
       "tags": []
     },
     {
-      "id": 105,
+      "id": 106,
       "title": "CohereLabs/cohere-transcribe-2.0",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-04T16:26:20.000Z",
-      "summary": "New model on Hugging Face · automatic-speech-recognition. 36710 downloads, 1148 likes.",
+      "summary": "New model on Hugging Face · automatic-speech-recognition. 40276 downloads, 1163 likes.",
       "tags": [
         "automatic speech recognition",
         "new-model"
       ]
     },
     {
-      "id": 106,
+      "id": 107,
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI",
@@ -1235,26 +1245,13 @@
       "tags": []
     },
     {
-      "id": 107,
+      "id": 108,
       "title": "Sandflow/dust-research-v1-9b",
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-04T15:21:18.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 584 downloads, 217 likes.",
-      "tags": [
-        "image text to text",
-        "new-model"
-      ]
-    },
-    {
-      "id": 108,
-      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "source": "Hugging Face Models",
-      "category": "model",
-      "date": "2026-12-04T14:01:48.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 7272867 downloads, 1409 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 1089 downloads, 237 likes.",
       "tags": [
         "image text to text",
         "new-model"
@@ -1262,6 +1259,19 @@
     },
     {
       "id": 109,
+      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "Hugging Face Models",
+      "category": "model",
+      "date": "2026-12-04T14:01:48.000Z",
+      "summary": "New model on Hugging Face · image-text-to-text. 7815924 downloads, 1446 likes.",
+      "tags": [
+        "image text to text",
+        "new-model"
+      ]
+    },
+    {
+      "id": 110,
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
       "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "source": "Hacker News",
@@ -1272,7 +1282,7 @@
       "tags": []
     },
     {
-      "id": 110,
+      "id": 111,
       "title": "OpenAI trails internal targets in year-end push to increase revenue",
       "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
       "source": "Hacker News",
@@ -1283,51 +1293,38 @@
       "tags": []
     },
     {
-      "id": 111,
+      "id": 112,
       "title": "jesdga/Qwen4-35B-A3B-Basalt",
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-04T10:01:59.000Z",
-      "summary": "New model on Hugging Face. 4314707 downloads, 922 likes.",
+      "summary": "New model on Hugging Face. 4468583 downloads, 937 likes.",
       "tags": [
         "new-model"
       ]
     },
     {
-      "id": 112,
+      "id": 113,
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-04T06:23:33.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 13017502 downloads, 4033 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 13846172 downloads, 4130 likes.",
       "tags": [
         "image text to text",
         "new-model"
       ]
     },
     {
-      "id": 113,
+      "id": 114,
       "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-04T05:56:38.000Z",
-      "summary": "New model on Hugging Face · text-generation. 490985 downloads, 1807 likes.",
-      "tags": [
-        "text generation",
-        "new-model"
-      ]
-    },
-    {
-      "id": 114,
-      "title": "strata-engine/Qwen4-35B-A3B-Strata",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "source": "Hugging Face Models",
-      "category": "model",
-      "date": "2026-12-04T05:44:10.000Z",
-      "summary": "New model on Hugging Face · text-generation. 2134126 downloads, 1199 likes.",
+      "summary": "New model on Hugging Face · text-generation. 511301 downloads, 1825 likes.",
       "tags": [
         "text generation",
         "new-model"
@@ -1335,6 +1332,19 @@
     },
     {
       "id": 115,
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "Hugging Face Models",
+      "category": "model",
+      "date": "2026-12-04T05:44:10.000Z",
+      "summary": "New model on Hugging Face · text-generation. 2238992 downloads, 1210 likes.",
+      "tags": [
+        "text generation",
+        "new-model"
+      ]
+    },
+    {
+      "id": 116,
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "source": "Hacker News",
@@ -1345,7 +1355,7 @@
       "tags": []
     },
     {
-      "id": 116,
+      "id": 117,
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "source": "OpenAI",
@@ -1355,20 +1365,20 @@
       "tags": []
     },
     {
-      "id": 117,
+      "id": 118,
       "title": "Comfy-Org/Direct3D-v3",
       "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-03T16:38:36.000Z",
-      "summary": "New model on Hugging Face · image-to-3d. 47799 downloads, 303 likes.",
+      "summary": "New model on Hugging Face · image-to-3d. 55359 downloads, 308 likes.",
       "tags": [
         "image to 3d",
         "new-model"
       ]
     },
     {
-      "id": 118,
+      "id": 119,
       "title": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
@@ -1381,7 +1391,7 @@
       ]
     },
     {
-      "id": 119,
+      "id": 120,
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "Hacker News",
@@ -1396,7 +1406,7 @@
       ]
     },
     {
-      "id": 120,
+      "id": 121,
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "source": "OpenAI",
@@ -1406,7 +1416,7 @@
       "tags": []
     },
     {
-      "id": 121,
+      "id": 122,
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
       "source": "OpenAI",
@@ -1418,7 +1428,7 @@
       ]
     },
     {
-      "id": 122,
+      "id": 123,
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "source": "OpenAI",
@@ -1428,26 +1438,13 @@
       "tags": []
     },
     {
-      "id": 123,
+      "id": 124,
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-03T04:11:31.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 33426285 downloads, 4140 likes.",
-      "tags": [
-        "image text to text",
-        "new-model"
-      ]
-    },
-    {
-      "id": 124,
-      "title": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hugging Face Models",
-      "category": "model",
-      "date": "2026-12-03T02:45:46.000Z",
-      "summary": "New model on Hugging Face · image-text-to-text. 355962 downloads, 10170 likes.",
+      "summary": "New model on Hugging Face · image-text-to-text. 34959868 downloads, 4190 likes.",
       "tags": [
         "image text to text",
         "new-model"
@@ -1455,6 +1452,19 @@
     },
     {
       "id": 125,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face Models",
+      "category": "model",
+      "date": "2026-12-03T02:45:46.000Z",
+      "summary": "New model on Hugging Face · image-text-to-text. 378565 downloads, 10296 likes.",
+      "tags": [
+        "image text to text",
+        "new-model"
+      ]
+    },
+    {
+      "id": 126,
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "source": "Hacker News",
@@ -1465,7 +1475,7 @@
       "tags": []
     },
     {
-      "id": 126,
+      "id": 127,
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI",
@@ -1477,7 +1487,7 @@
       ]
     },
     {
-      "id": 127,
+      "id": 128,
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI",
@@ -1487,7 +1497,7 @@
       "tags": []
     },
     {
-      "id": 128,
+      "id": 129,
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
       "source": "Hacker News",
@@ -1498,19 +1508,19 @@
       "tags": []
     },
     {
-      "id": 129,
+      "id": 130,
       "title": "facebook/universal-brain-base",
       "url": "https://huggingface.co/facebook/universal-brain-base",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-02T16:23:48.000Z",
-      "summary": "New model on Hugging Face. 52104 downloads, 543 likes.",
+      "summary": "New model on Hugging Face. 70363 downloads, 548 likes.",
       "tags": [
         "new-model"
       ]
     },
     {
-      "id": 130,
+      "id": 131,
       "title": "SubQSavant: 4M Context Window LLM",
       "url": "https://subq.ai/",
       "source": "Hacker News",
@@ -1523,7 +1533,7 @@
       ]
     },
     {
-      "id": 131,
+      "id": 132,
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
@@ -1533,7 +1543,7 @@
       "tags": []
     },
     {
-      "id": 132,
+      "id": 133,
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Hacker News",
@@ -1544,7 +1554,7 @@
       "tags": []
     },
     {
-      "id": 133,
+      "id": 134,
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI",
@@ -1554,7 +1564,7 @@
       "tags": []
     },
     {
-      "id": 134,
+      "id": 135,
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "url": "https://openai.com/business/customer-stories/godaddy",
       "source": "OpenAI",
@@ -1564,16 +1574,6 @@
       "tags": [
         "safety/alignment"
       ]
-    },
-    {
-      "id": 135,
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "category": "news",
-      "date": "2026-12-02T00:00:00.000Z",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "tags": []
     },
     {
       "id": 136,
@@ -1587,19 +1587,29 @@
     },
     {
       "id": 137,
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "news",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "tags": []
+    },
+    {
+      "id": 138,
       "title": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face Models",
       "category": "model",
       "date": "2026-12-01T19:10:20.000Z",
-      "summary": "New model on Hugging Face · image-to-image. 8624 downloads, 1307 likes.",
+      "summary": "New model on Hugging Face · image-to-image. 9175 downloads, 1326 likes.",
       "tags": [
         "image to image",
         "new-model"
       ]
     },
     {
-      "id": 138,
+      "id": 139,
       "title": "Amazon releases its first open-weight model, Ergo",
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "source": "Hacker News",
@@ -1612,7 +1622,7 @@
       ]
     },
     {
-      "id": 139,
+      "id": 140,
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "source": "Google DeepMind",
@@ -1622,7 +1632,7 @@
       "tags": []
     },
     {
-      "id": 140,
+      "id": 141,
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "source": "Google DeepMind",
@@ -1634,7 +1644,7 @@
       ]
     },
     {
-      "id": 141,
+      "id": 142,
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source": "OpenAI",
@@ -1644,7 +1654,7 @@
       "tags": []
     },
     {
-      "id": 142,
+      "id": 143,
       "title": "It seems a Gemini ban might not be limited to just Gemini",
       "url": "https://flaviocopes.com/google-ai-account-bans/",
       "source": "Hacker News",
@@ -1655,7 +1665,7 @@
       "tags": []
     },
     {
-      "id": 143,
+      "id": 144,
       "title": "Clairic and Clairic-flash are now open-weight",
       "url": "https://blog.cloudflare.com/open-clairic/",
       "source": "Hacker News",
@@ -1668,7 +1678,7 @@
       ]
     },
     {
-      "id": 144,
+      "id": 145,
       "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
       "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "source": "Hacker News",
@@ -1679,7 +1689,7 @@
       "tags": []
     },
     {
-      "id": 145,
+      "id": 146,
       "title": "Compare AI models side by side in a spreadsheet format",
       "url": "https://gentable.ai/",
       "source": "Hacker News",
@@ -1690,7 +1700,7 @@
       "tags": []
     },
     {
-      "id": 146,
+      "id": 147,
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
       "source": "Hacker News",
@@ -1699,18 +1709,6 @@
       "summary": "536 points, 190 comments",
       "discussUrl": "https://news.ycombinator.com/item?id=50699217",
       "tags": []
-    },
-    {
-      "id": 147,
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "category": "news",
-      "date": "2026-11-30T08:00:00.000Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "tags": [
-        "agents"
-      ]
     },
     {
       "id": 148,
